@@ -6,7 +6,11 @@ Simulación controlada de una campaña de phishing dentro de **máquinas virtual
 
 ##  Demostración
 
-[![Demostración del laboratorio: VM1-Servidor (izquierda) y VM2-Victima (derecha)](EVIDENCIAS/portada-demo.jpg)](EVIDENCIAS/demo-laboratorio.mp4)
+
+
+https://github.com/user-attachments/assets/e3ae61b8-7510-4910-94a0-02e3bd929668
+
+
 
 *VM1-Servidor (izquierda) y VM2-Victima (derecha). Haz clic en la imagen para ver el video completo (47 s).*
 
